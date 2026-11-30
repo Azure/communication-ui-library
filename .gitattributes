@@ -5,6 +5,10 @@ shrinkwrap.yaml              merge=binary
 npm-shrinkwrap.json          merge=binary
 yarn.lock                    merge=binary
 
+# Keep inferred icon API declarations consistent across Windows and Linux.
+packages/react-components/src/theming/icons.tsx text eol=lf
+packages/react-composites/src/composites/common/icons.tsx text eol=lf
+
 # Rush's JSON config files use JavaScript-style code comments.  The rule below prevents pedantic
 # syntax highlighters such as GitHub's from highlighting these comments as errors.  Your text editor
 # may also require a special configuration to allow comments in JSON.
