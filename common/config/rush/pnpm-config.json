@@ -91,7 +91,12 @@
   "globalOverrides": {
     // "example1": "^1.0.0",
     // "example2": "npm:@company/example2@^1.0.0"
-    "axios": "^1.12.2",
+    "axios": "1.16.0",
+    "fast-uri": "3.1.5",
+    "fast-xml-parser": "5.5.6",
+    "flatted": "3.4.2",
+    "form-data": "^4.0.6",
+    "lodash": "4.18.1",
     "picomatch@^2.0.0": "2.3.2",
     "picomatch@^4.0.0": "4.0.4",
     "playwright": "^1.55.1",
