@@ -27,6 +27,14 @@ overrides:
   path-to-regexp@<0.1.13: 0.1.13
   js-yaml@^3.0.0: 3.15.1
   js-yaml@^4.0.0: 4.3.1
+  minimatch@^3.0.0: 3.1.5
+  minimatch@^5.0.0: 5.1.8
+  minimatch@^9.0.0: 9.0.7
+  minimatch@^10.0.0: 10.2.3
+  undici@^5.0.0: ^6.27.0
+  websocket-driver@^0.7.0: 0.7.5
+  ws@^7.0.0: 7.5.11
+  ws@^8.0.0: 8.21.0
 
 dependencies:
   '@azure/communication-calling':
