@@ -1,8 +1,0 @@
-{
-  "area": "fix",
-  "workstream": "Dependencies",
-  "type": "patch",
-  "comment": "Upgrade nanoid to 3.3.18 to prevent denial of service from zero or negative ID sizes",
-  "packageName": "@azure/communication-react",
-  "dependentChangeType": "patch"
-}
