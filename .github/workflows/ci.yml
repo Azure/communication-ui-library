@@ -157,12 +157,12 @@ jobs:
         # No need to run this step when the base is a release branch
         # but it's still needed for the upload bundle report step when main is updated
         if: ${{ !startsWith(github.event.pull_request.base.ref, 'release/') }}
-        run: npx nyc merge temp/jest/coverage/detailed-report/ temp/jest/current/merge/detailed-full/coverage-report.json
+        run: node common/config/node_modules/nyc/bin/nyc.js merge temp/jest/coverage/detailed-report/ temp/jest/current/merge/detailed-full/coverage-report.json
       - name: Create a summary report from the detailed report
         # No need to run this step when the base is a release branch
         # but it's still needed for the upload bundle report step when main is updated
         if: ${{ !startsWith(github.event.pull_request.base.ref, 'release/') }}
-        run: npx nyc report --temp-dir temp/jest/current/merge/detailed-full/ --report-dir temp/jest/current/merge/summary/ --reporter json-summary
+        run: node common/config/node_modules/nyc/bin/nyc.js report --temp-dir temp/jest/current/merge/detailed-full/ --report-dir temp/jest/current/merge/summary/ --reporter json-summary
       # Upload coverage report to review the merged report locally
       - name: Upload detailed and summary jest coverage reports
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
