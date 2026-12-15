@@ -30,6 +30,7 @@
     "eslint-plugin-jsdoc": "^50.6.17",
     "eslint": "^9.28.0",
     "globals": "~16.2.0",
+    "nyc": "15.1.0",
     "rollup-plugin-sourcemaps": "~0.6.3",
     "rollup-plugin-svg": "~2.0.0",
     "rollup": "^4.40.2",
