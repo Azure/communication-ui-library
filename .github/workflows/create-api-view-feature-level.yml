@@ -19,14 +19,15 @@ jobs:
     permissions: read-all
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE so job can access it
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
       # Ensure node version is great enough
       - name: Use Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
-          node-version: 'lts/*'
+          # Node 24 LTS: rush.json supports >=22 <25; Node 26 before 26.15.1 is affected by CVE-2026-143945
+          node-version: '^24.22.1'
       # Install dependencies
       - name: Install rush
         run: npm install -g @microsoft/rush@$(jq -r '.rushVersion' "rush.json")
@@ -37,7 +38,7 @@ jobs:
         run: rush generate-api-diff --feature ${{ github.event.inputs.feature }}
       # Upload apis as artifact
       - name: Upload apis as action artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: apis
           path: apis/
