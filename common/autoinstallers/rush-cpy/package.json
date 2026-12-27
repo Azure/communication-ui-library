@@ -4,10 +4,5 @@
   "private": true,
   "dependencies": {
     "cpy-cli": "^5.0.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "picomatch@^2.0.0": "2.3.2"
-    }
   }
 }
